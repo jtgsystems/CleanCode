@@ -5,6 +5,11 @@ Updated: December 2025 - Latest framework versions
 
 from setuptools import find_packages, setup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 setup(
     name="ENHANCER",  # Package name as specified in instructions
     version="1.0.0",  # Version information
